@@ -1,15 +1,10 @@
 name: "this is my 1st GH"
 on:
   push:
-    branches: [ "*"]
+    branches: [ "*" ]
 jobs:
   my-first-job:
     runs-on: ubuntu-latest
     steps:
       - name: "checkout my code"
-        run: "welcome to dem"
-        
-        
-
-        
-    
+        run: echo "checkout my code"
