@@ -1,0 +1,26 @@
+name: " this is for matrix workflow"
+
+on:
+  push:
+    branches: ["*"]
+jobs:
+  node-setup:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      matrix:
+        os:
+          - ubuntu-latest
+          - macos-latest
+          - windows-latest
+        node:
+          - 24
+          - 28
+          - 26
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: ${{ matrix.node }}
+      - run: node app.js
+      - run: node --version
+
