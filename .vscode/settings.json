@@ -1,0 +1,8 @@
+{
+  "editor.autoIndent": "full",
+  "[yaml]": {
+    "editor.tabSize": 2,
+    "editor.insertSpaces": true,
+    "editor.autoIndent": "full"
+  }
+}
