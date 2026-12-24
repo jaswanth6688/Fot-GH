@@ -7,7 +7,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: "checkout my code"
-        run: "welcome to demo"
+        run: "welcome to dem"
         
         
 
