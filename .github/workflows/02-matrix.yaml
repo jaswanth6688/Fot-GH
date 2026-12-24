@@ -13,8 +13,8 @@ jobs:
           - macos-latest
           - windows-latest
         node:
+          - 22
           - 24
-          - 28
           - 26
     steps:
       - uses: actions/checkout@v7
