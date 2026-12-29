@@ -22,5 +22,6 @@ jobs:
       - uses: actions/setup-node@v7
         with:
           node-version: ${{ matrix.node }}
+      - run: node app.js    
       - run: node --version
 
