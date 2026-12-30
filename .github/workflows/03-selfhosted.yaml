@@ -1,0 +1,15 @@
+name: " this is for self hosted"
+on: 
+  push:
+    branches: ["*"]
+jobs:
+  self-hosted:
+    runs-on: self-hosted
+    steps:
+      - name: checcks the code
+        uses: actions/checkout@v7
+      - name: for node-version
+        run: node app.js
+      - name: access s3 buckets
+        run: |
+          aws s3 ls
