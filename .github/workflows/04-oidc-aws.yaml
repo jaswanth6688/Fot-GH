@@ -13,7 +13,7 @@ jobs:
       - name: chekout for accesing aws
         uses:  aws-actions/configure-aws-credentials@v6.3.3
         with:
-         aws-region: ${{variable.REGION}}
+         aws-region: ${{vars.REGION}}
          role-to-assume: ${{secrets.ARN_ROLE}}
       - name: now acess s3bucket
         run: |
