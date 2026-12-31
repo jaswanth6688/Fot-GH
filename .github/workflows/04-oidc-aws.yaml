@@ -1,0 +1,22 @@
+name: "acces through oidc"
+on:
+  push:
+    branches: ["*"]
+  
+permissions:
+  id-token: write
+  contents: read
+jobs:
+  oidc-setup:
+    runs-on: ubuntu-latest
+    steps:
+      - name: chekout for accesing aws
+        uses:  aws-actions/configure-aws-credentials@v6.3.3
+        with:
+         aws-region: ${{variable.REGION}}
+         role-to-assume: ${{secrets.ARN_ROLE}}
+      - name: now acess s3bucket
+        run: |
+          aws s3 ls
+          aws s3 mb s3://jaswanth.gha.oidc
+
